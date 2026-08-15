@@ -2,15 +2,15 @@
 
 <p align="center">
   Adana'dan yazılım geliştirici.<br>
-  Masaüstü ve web tarafında C# ve ASP.NET, otomasyon işlerinde PowerShell ve Python.<br>
-  Son dönemde Android.
+  Web tarafında PHP ve Next.js, masaüstünde C# ve ASP.NET.<br>
+  Otomasyon işlerinde PowerShell ve Python, son dönemde Android.
 </p>
 
 <p align="center">
   <sub>
     Software developer based in Adana, Türkiye.<br>
-    C# and ASP.NET for desktop and web, PowerShell and Python for automation.<br>
-    Currently working with Android.
+    PHP and Next.js on the web, C# and ASP.NET on desktop.<br>
+    PowerShell and Python for automation, lately Android.
   </sub>
 </p>
 
@@ -34,7 +34,7 @@
 ### Kullandıklarım &nbsp;·&nbsp; Tech stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=cs,dotnet,kotlin,androidstudio,python,php,js,html,css,mysql,git,github,visualstudio,vscode&perline=7" alt="Teknolojiler">
+  <img src="https://skillicons.dev/icons?i=php,nextjs,react,ts,js,cs,dotnet,kotlin,androidstudio,python,html,css,mysql,git&perline=7" alt="Teknolojiler">
 </p>
 
 <p align="center">
