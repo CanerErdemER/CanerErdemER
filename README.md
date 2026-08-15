@@ -7,6 +7,14 @@
 </p>
 
 <p align="center">
+  <sub>
+    Software developer based in Adana, Türkiye.<br>
+    C# and ASP.NET for desktop and web, PowerShell and Python for automation.<br>
+    Currently working with Android.
+  </sub>
+</p>
+
+<p align="center">
   <a href="mailto:zerosoft.dijital@gmail.com">
     <img src="https://img.shields.io/badge/E--posta-zerosoft.dijital-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="E-posta">
   </a>
@@ -23,28 +31,15 @@
 
 ---
 
-### Kullandıklarım
+### Kullandıklarım &nbsp;·&nbsp; Tech stack
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=cs,dotnet,kotlin,androidstudio,python,php,js,html,css,mysql,git,github,visualstudio,vscode&perline=7" alt="Teknolojiler">
 </p>
 
 <p align="center">
-  <em>Ayrıca: PowerShell (otomasyon ve raporlama betikleri), Jetpack Compose, Gradle.</em>
-</p>
-
----
-
-### Eski projeler
-
-Öğrenirken hobi olarak yazdığım oyunlar ve denemeler.
-
-<p align="center">
-  <a href="https://github.com/CanerErdemER/GoldDigger"><img src="https://img.shields.io/badge/GoldDigger-C%23-512BD4?style=flat-square&logo=csharp&logoColor=white" alt="GoldDigger"></a>
-  <a href="https://github.com/CanerErdemER/ColorMemory"><img src="https://img.shields.io/badge/ColorMemory-C%23-512BD4?style=flat-square&logo=csharp&logoColor=white" alt="ColorMemory"></a>
-  <a href="https://github.com/CanerErdemER/DiceS"><img src="https://img.shields.io/badge/DiceS-C%23-512BD4?style=flat-square&logo=csharp&logoColor=white" alt="DiceS"></a>
-  <a href="https://github.com/CanerErdemER/LearningEnglish"><img src="https://img.shields.io/badge/LearningEnglish-C%23-512BD4?style=flat-square&logo=csharp&logoColor=white" alt="LearningEnglish"></a>
-  <a href="https://github.com/CanerErdemER/Okutest"><img src="https://img.shields.io/badge/Okutest-C%23-512BD4?style=flat-square&logo=csharp&logoColor=white" alt="Okutest"></a>
-  <a href="https://github.com/CanerErdemER/VolumetricLigthing"><img src="https://img.shields.io/badge/VolumetricLigthing-C%23-512BD4?style=flat-square&logo=csharp&logoColor=white" alt="VolumetricLigthing"></a>
-  <a href="https://github.com/CanerErdemER/Garden_Secrets"><img src="https://img.shields.io/badge/Garden__Secrets-ASP.NET-5C2D91?style=flat-square&logo=dotnet&logoColor=white" alt="Garden_Secrets"></a>
+  <sub>
+    Ayrıca: PowerShell (otomasyon ve raporlama betikleri), Jetpack Compose, Gradle.<br>
+    Also: PowerShell (automation and reporting scripts), Jetpack Compose, Gradle.
+  </sub>
 </p>
