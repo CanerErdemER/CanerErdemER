@@ -35,26 +35,6 @@
 
 ---
 
-### Zikirmatik
-
-Kotlin ve Jetpack Compose ile yazdığım dijital tesbih. Google Play'e çıkmak üzere.
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin">
-  <img src="https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white" alt="Jetpack Compose">
-  <img src="https://img.shields.io/badge/Material%203-757575?style=for-the-badge&logo=materialdesign&logoColor=white" alt="Material 3">
-  <img src="https://img.shields.io/badge/AdMob-EA4335?style=for-the-badge&logo=googleads&logoColor=white" alt="AdMob">
-  <img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android">
-</p>
-
-Altı tesbih malzemesi — kehribar, kedigözü, oltu, sedef, gül ağacı, firuze — ekranda gerçek malzemenin ışık davranışına göre çiziliyor. Kedigözünün kırılma çizgisi, kehribarın içten aydınlanması ve sedefin yüzey parıltısı ayrı ayrı hesaplanıyor.
-
-Her 33'te titreşim, tur sonunda ayrı bir desen. Ekran kapalıyken ses tuşlarıyla sayabilme, günlük hatırlatma, kesintisiz gün takibi. On bir dil.
-
-[Gizlilik politikası](https://canererdemer.github.io/zikirmatik-privacy/)
-
----
-
 ### Depolar
 
 | Proje | Dil | Ne yapar |
