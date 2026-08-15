@@ -66,5 +66,3 @@ Her 33'te titreşim, tur sonunda ayrı bir desen. Ekran kapalıyken ses tuşlar�
 | [LearningEnglish](https://github.com/CanerErdemER/LearningEnglish) | C# | Kelime çalışma uygulaması |
 | [Okutest](https://github.com/CanerErdemER/Okutest) | C# | Test uygulaması |
 | [DiceS](https://github.com/CanerErdemER/DiceS) | C# | Zar simülasyonu |
-| [STDjango](https://github.com/CanerErdemER/STDjango) | PowerShell | Kurulum ve ortam betikleri |
-| [Galeri](https://github.com/CanerErdemER/Galeri) | PowerShell | Görsel işleme betikleri |
