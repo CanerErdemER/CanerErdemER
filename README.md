@@ -35,14 +35,16 @@
 
 ---
 
-### Depolar
+### Eski projeler
 
-| Proje | Dil | Ne yapar |
-|---|---|---|
-| [Garden_Secrets](https://github.com/CanerErdemER/Garden_Secrets) | ASP.NET | Web uygulaması |
-| [VolumetricLigthing](https://github.com/CanerErdemER/VolumetricLigthing) | C# | Hacimsel aydınlatma denemesi |
-| [GoldDigger](https://github.com/CanerErdemER/GoldDigger) | C# | Oyun |
-| [ColorMemory](https://github.com/CanerErdemER/ColorMemory) | C# | Renk hafıza oyunu |
-| [LearningEnglish](https://github.com/CanerErdemER/LearningEnglish) | C# | Kelime çalışma uygulaması |
-| [Okutest](https://github.com/CanerErdemER/Okutest) | C# | Test uygulaması |
-| [DiceS](https://github.com/CanerErdemER/DiceS) | C# | Zar simülasyonu |
+Öğrenirken hobi olarak yazdığım oyunlar ve denemeler.
+
+<p align="center">
+  <a href="https://github.com/CanerErdemER/GoldDigger"><img src="https://img.shields.io/badge/GoldDigger-C%23-512BD4?style=flat-square&logo=csharp&logoColor=white" alt="GoldDigger"></a>
+  <a href="https://github.com/CanerErdemER/ColorMemory"><img src="https://img.shields.io/badge/ColorMemory-C%23-512BD4?style=flat-square&logo=csharp&logoColor=white" alt="ColorMemory"></a>
+  <a href="https://github.com/CanerErdemER/DiceS"><img src="https://img.shields.io/badge/DiceS-C%23-512BD4?style=flat-square&logo=csharp&logoColor=white" alt="DiceS"></a>
+  <a href="https://github.com/CanerErdemER/LearningEnglish"><img src="https://img.shields.io/badge/LearningEnglish-C%23-512BD4?style=flat-square&logo=csharp&logoColor=white" alt="LearningEnglish"></a>
+  <a href="https://github.com/CanerErdemER/Okutest"><img src="https://img.shields.io/badge/Okutest-C%23-512BD4?style=flat-square&logo=csharp&logoColor=white" alt="Okutest"></a>
+  <a href="https://github.com/CanerErdemER/VolumetricLigthing"><img src="https://img.shields.io/badge/VolumetricLigthing-C%23-512BD4?style=flat-square&logo=csharp&logoColor=white" alt="VolumetricLigthing"></a>
+  <a href="https://github.com/CanerErdemER/Garden_Secrets"><img src="https://img.shields.io/badge/Garden__Secrets-ASP.NET-5C2D91?style=flat-square&logo=dotnet&logoColor=white" alt="Garden_Secrets"></a>
+</p>
