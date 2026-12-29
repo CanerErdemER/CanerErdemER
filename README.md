@@ -15,8 +15,8 @@
 </p>
 
 <p align="center">
-  <a href="mailto:zerosoft.dijital@gmail.com">
-    <img src="https://img.shields.io/badge/E--posta-zerosoft.dijital-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="E-posta">
+  <a href="mailto:info@bordoat.com">
+    <img src="https://img.shields.io/badge/E--posta-info%40bordoat.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="E-posta">
   </a>
   <a href="https://www.linkedin.com/in/caner-erdem-er-abb623235/">
     <img src="https://img.shields.io/badge/LinkedIn-Caner%20Erdem%20Er-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
